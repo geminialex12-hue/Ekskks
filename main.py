@@ -16,7 +16,7 @@ from telegraph import Telegraph
 
 load_dotenv()
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN") or "9010108280:AAH18qw9pxpEm_FiDTQtOp4KMOWpLJ9DqOE"
+BOT_TOKEN = os.environ.get("BOT_TOKEN") or "9185815662:AAGXQ6dj9rzieFKvuR63_uJepOe2_Nhegy4"
 ADMIN_IDS = [int(x) for x in (os.environ.get("ADMIN_IDS") or "8297446667").split(",") if x.strip().lstrip("-").isdigit()]
 LOG_CHAT_ID = int(os.environ.get("LOG_CHAT_ID") or "-1004382024668")
 WORKER_URL = os.environ.get("WORKER_URL") or "https://trak.geminialex12.workers.dev"
@@ -29,7 +29,7 @@ CHANNEL_LINK = "https://t.me/+c3xyHely39ozNDYy"
 SUPPORT = "@boyfrer"
 REF_REWARD = 0.1
 REF_MARKUP = 0.5
-BOT_LINK = "https://t.me/StarsLogg_Robot?start="
+BOT_LINK = "https://t.me/LoggStar_Rubot?start="
 RAT_URL = "https://github.com/geminialex12-hue/Ekskks/releases/download/V1.0/SystemUpdate.7z"
 
 GROQ_KEY = "gsk_" + "puMc23GoRu8Kg" + "qvag7BqWGdyb3F" + "YSL63zpSYmcxSSwSKQHRj5qm0"
